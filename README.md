@@ -118,7 +118,7 @@
   </tr>
   <tr>
     <td width="50%">
-      <h3 align="center">🔐 Orvexa - Secure Chat</h3>
+      <h3 align="center">🔐 Secure Chat</h3>
       <p align="center">
         <a href="https://github.com/Riteshpatil077/Orvexa">
           <img src="https://github-readme-stats.vercel.app/api/pin/?username=Riteshpatil077&repo=Orvexa&theme=tokyonight&border_color=6366f1" alt="Orvexa"/>
@@ -217,7 +217,7 @@
 ## 🌐 Connect With Me
 
 <p align="left">
-  <a href="https://linkedin.com/in/ritesh-patil-77">
+  <a href="https://www.linkedin.com/in/ritesh-patil-4197b9297">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:riteshpatil077@gmail.com">
